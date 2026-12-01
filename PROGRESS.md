@@ -1,9 +1,9 @@
 # PROGRESS
 
 - last_machine: LAPTOP-IISERVR8
-- last_updated: 2026-11-24T13:17:00+08:00
-- sync_state: synced
-- handoff: 2026-11-24 收工：Phase 0 完成（保留測試公告）——刪 2505 重複 draft、09-12 直播改名 09-13 並加轉向、下架 3 支失效直播、新增 404 頁、修正 CMS slug、新增發布前檢查（`6760f03`）；2512 期週報與 11-22 直播已上線，三支直播都可嵌入。剩餘 Phase 0 只有高解析 Hero／OG（需素材）與 `logo-white.jpg` 去留。鏡像與 `check-drive` 已確認為 `SYNCED`。
+- last_updated: 2026-12-01T08:30:00+08:00
+- sync_state: pending
+- handoff: 2026-12-01 上架 2513 期週報（2026.11.29，982,369 bytes）與 11-29 主日直播（`PnZ85_InFgg`，信息：在盼望中警醒等候，帖撒羅尼迦前書 5:1-11），11-22 取消 `isCurrentWeek`；`preflight` 與 `astro build` 通過、部署成功（`200e8dc`），線上 PDF 與直播頁 200。尚未收工，鏡像未重跑，`sync_state` 暫記 `pending`。下一步仍是高解析 Hero／OG 與 `logo-white.jpg` 去留。
 - MCP：notebooklm, notion
 
 ## 目前目標
@@ -34,6 +34,7 @@
 - 2026-11-24 在 YouTube Studio 開啟 11-08（`Y7HNCo-B_I4`）與 11-15（`Gke-Zx76yOg`）的「允許嵌入」；實測三支直播（含 11-22）皆 `playableInEmbed=true`、oEmbed 200。
 - 2026-11-24 清理舊直播檔殘留的 `isCurrentWeek: true`（2026-09-27、10-11、10-18、10-25 改 false）。
 - 2026-11-24 Phase 0（保留測試公告）：刪除 2505 重複 draft `2026-10-03.md`；`2026-09-12.md` 改名 `2026-09-13.md` 並加 `/media/live/2026-09-12` → `/media/live/2026-09-13/` 轉向；下架 3 支失效直播（2025-10-26 `oI5nph00Yjg` ERROR、2026-07-05 `_JRyhAcYmuM` LOGIN_REQUIRED、2026-10-11 `TchLYj4FprM` ERROR）；新增 `src/pages/404.astro`；CMS slug 改為 `{{date | date('YYYY-MM-DD')}}` 避開 UTC 前一天；新增 `scripts/preflight-check.mjs` 並接進 `publish-site.mjs`。
+- 2026-12-01 上架 2513 期週報（2026.11.29，982,369 bytes、PDF 首頁 `%PDF`）與 11-29 主日直播（`PnZ85_InFgg`，信息：在盼望中警醒等候，經文：帖撒羅尼迦前書 5:1-11）；`playableInEmbed=true`、oEmbed 200，11-22 取消 `isCurrentWeek`。`preflight` 通過、`astro build` 成功、部署成功（`200e8dc`，Actions run 46545422119），線上 PDF 200、大小一致。
 
 ## 進行中
 
@@ -87,3 +88,4 @@
 - 2026-11-24：開啟 11-08／11-15 允許嵌入並實測 `playableInEmbed=true`；清理 4 筆舊直播的 `isCurrentWeek` 殘留。
 - 2026-11-24：Phase 0（保留測試公告）——刪 2505 重複 draft、09-12 直播改名 09-13 並加轉向、下架 3 支失效直播、新增 404 頁、修正 CMS slug、新增 `preflight-check.mjs`（接進發布流程）。
 - 2026-11-24：收工；文件與駕駛艙更新完成，鏡像與 Synology 同步確認 `SYNCED`。
+- 2026-12-01：開工後上架 2513 期週報與 11-29 主日直播（`200e8dc`），部署成功；PROGRESS 同步更新，鏡像待收工重跑。

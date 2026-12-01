@@ -1,9 +1,9 @@
 # PROGRESS
 
 - last_machine: LAPTOP-IISERVR8
-- last_updated: 2026-12-01T08:35:00+08:00
-- sync_state: pending
-- handoff: 2026-12-01 上架 2513 期週報（2026.11.29，982,369 bytes）與 11-29 主日直播（`PnZ85_InFgg`，信息：在盼望中警醒等候，帖撒羅尼迦前書 5:1-11），11-22 取消 `isCurrentWeek`；`preflight` 與 `astro build` 通過、部署成功（`200e8dc`、`e4ac294`），線上 PDF 與直播頁 200。收工時重跑鏡像，`sync_state` 依 `check-drive` 結果更新。
+- last_updated: 2026-12-01T08:36:00+08:00
+- sync_state: synced
+- handoff: 2026-12-01 上架 2513 期週報（2026.11.29，982,369 bytes）與 11-29 主日直播（`PnZ85_InFgg`，信息：在盼望中警醒等候，帖撒羅尼迦前書 5:1-11），11-22 取消 `isCurrentWeek`；部署成功（`200e8dc`、`e4ac294`），線上 PDF 與直播頁 200。收工 commit `05ed0fd` 已推送，鏡像 290 檔、78.06 MB，`check-drive` 判定 `SYNCED`（0 待處理、0 卡住）。下一步：高解析 Hero／OG 與 `logo-white.jpg` 去留。
 - MCP：notebooklm, notion
 
 ## 交接卡

@@ -1,10 +1,21 @@
 # PROGRESS
 
 - last_machine: LAPTOP-IISERVR8
-- last_updated: 2026-12-01T08:30:00+08:00
+- last_updated: 2026-12-01T08:35:00+08:00
 - sync_state: pending
-- handoff: 2026-12-01 上架 2513 期週報（2026.11.29，982,369 bytes）與 11-29 主日直播（`PnZ85_InFgg`，信息：在盼望中警醒等候，帖撒羅尼迦前書 5:1-11），11-22 取消 `isCurrentWeek`；`preflight` 與 `astro build` 通過、部署成功（`200e8dc`），線上 PDF 與直播頁 200。尚未收工，鏡像未重跑，`sync_state` 暫記 `pending`。下一步仍是高解析 Hero／OG 與 `logo-white.jpg` 去留。
+- handoff: 2026-12-01 上架 2513 期週報（2026.11.29，982,369 bytes）與 11-29 主日直播（`PnZ85_InFgg`，信息：在盼望中警醒等候，帖撒羅尼迦前書 5:1-11），11-22 取消 `isCurrentWeek`；`preflight` 與 `astro build` 通過、部署成功（`200e8dc`、`e4ac294`），線上 PDF 與直播頁 200。收工時重跑鏡像，`sync_state` 依 `check-drive` 結果更新。
 - MCP：notebooklm, notion
+
+## 交接卡
+
+- 現在做到哪：2513 期週報與 11-29 主日直播已上架、線上驗證 200；收工更新文件、駕駛艙與鏡像
+- 最後 commit：`e4ac294`（本次收工 commit 緊接其後，見 `git log`）
+- 已 push：是
+- 下一步第一個動作：更換高解析 Hero／OG（需至少 1920 寬素材），或補 12-06（2514 期）週報與直播
+- 阻塞：Hero／OG 缺高解析素材；歷史照片與兒童肖像同意原則未定
+- 相關檔案／計畫：`src/content/liveStream/2026-11-29.md`、`src/content/bulletins/2026-11-29.md`、`public/uploads/bulletins/bulletin-2026-11-29.pdf`
+- 讀取提示：只讀本卡與「下一步」，不要整檔重讀
+- 更新時間／機器：2026-12-01 08:35／LAPTOP-IISERVR8
 
 ## 目前目標
 

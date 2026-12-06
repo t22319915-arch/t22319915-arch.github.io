@@ -2,14 +2,14 @@
 
 - last_machine: AFRO
 - last_updated: 2026-12-06T23:18:23+08:00
-- sync_state: pending
-- handoff: 2026-12-06 上架 2514 期週報（2026.12.06，1,455,497 bytes）與 12-06 主日直播（`psRk6yotU6A`，信息：在盼望中彼此建立，帖撒羅尼迦前書 5:12-24），11-29 取消 `isCurrentWeek`。本機原缺 `node_modules`，已 `npm ci` 重建；`astro build` 136 頁通過，發布 `393ce67`、Actions 部署成功，線上 PDF 與直播頁 200。收工文件與鏡像待完成。
+- sync_state: synced
+- handoff: 2026-12-06 上架 2514 期週報（2026.12.06，1,455,497 bytes）與 12-06 主日直播（`psRk6yotU6A`，信息：在盼望中彼此建立，帖撒羅尼迦前書 5:12-24），11-29 取消 `isCurrentWeek`。本機原缺 `node_modules`，已 `npm ci` 重建；`astro build` 136 頁通過，發布 `393ce67`、Actions 部署成功，線上 PDF 與直播頁 200。收工文件與駕駛艙已更新，鏡像 293 檔、79.45 MB，`check-drive` 判定 `SYNCED`。
 - MCP：notebooklm, notion
 
 ## 交接卡
 
-- 現在做到哪：2514 期週報與 12-06 主日直播已上架、線上驗證 200；正在收工更新文件、駕駛艙與鏡像
-- 最後 commit：`393ce67`（本次收工 commit 緊接其後，見 `git log`）
+- 現在做到哪：2514 期週報與 12-06 主日直播已上架、線上驗證 200；收工文件、駕駛艙與鏡像完成
+- 最後 commit：`a0c5fe1`（收工文件；同步狀態 commit 緊接其後，見 `git log`）
 - 已 push：是
 - 下一步第一個動作：更換高解析 Hero／OG（需至少 1920 寬素材），或跑 FB 素材庫 Phase A
 - 阻塞：Hero／OG 缺高解析素材；歷史照片與兒童肖像同意原則未定

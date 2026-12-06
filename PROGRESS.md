@@ -1,21 +1,21 @@
 # PROGRESS
 
-- last_machine: LAPTOP-IISERVR8
-- last_updated: 2026-12-01T08:36:00+08:00
-- sync_state: synced
-- handoff: 2026-12-01 上架 2513 期週報（2026.11.29，982,369 bytes）與 11-29 主日直播（`PnZ85_InFgg`，信息：在盼望中警醒等候，帖撒羅尼迦前書 5:1-11），11-22 取消 `isCurrentWeek`；部署成功（`200e8dc`、`e4ac294`），線上 PDF 與直播頁 200。收工 commit `05ed0fd` 已推送，鏡像 290 檔、78.06 MB，`check-drive` 判定 `SYNCED`（0 待處理、0 卡住）。下一步：高解析 Hero／OG 與 `logo-white.jpg` 去留。
+- last_machine: AFRO
+- last_updated: 2026-12-06T23:18:23+08:00
+- sync_state: pending
+- handoff: 2026-12-06 上架 2514 期週報（2026.12.06，1,455,497 bytes）與 12-06 主日直播（`psRk6yotU6A`，信息：在盼望中彼此建立，帖撒羅尼迦前書 5:12-24），11-29 取消 `isCurrentWeek`。本機原缺 `node_modules`，已 `npm ci` 重建；`astro build` 136 頁通過，發布 `393ce67`、Actions 部署成功，線上 PDF 與直播頁 200。收工文件與鏡像待完成。
 - MCP：notebooklm, notion
 
 ## 交接卡
 
-- 現在做到哪：2513 期週報與 11-29 主日直播已上架、線上驗證 200；收工更新文件、駕駛艙與鏡像
-- 最後 commit：`e4ac294`（本次收工 commit 緊接其後，見 `git log`）
+- 現在做到哪：2514 期週報與 12-06 主日直播已上架、線上驗證 200；正在收工更新文件、駕駛艙與鏡像
+- 最後 commit：`393ce67`（本次收工 commit 緊接其後，見 `git log`）
 - 已 push：是
-- 下一步第一個動作：更換高解析 Hero／OG（需至少 1920 寬素材），或補 12-06（2514 期）週報與直播
+- 下一步第一個動作：更換高解析 Hero／OG（需至少 1920 寬素材），或跑 FB 素材庫 Phase A
 - 阻塞：Hero／OG 缺高解析素材；歷史照片與兒童肖像同意原則未定
-- 相關檔案／計畫：`src/content/liveStream/2026-11-29.md`、`src/content/bulletins/2026-11-29.md`、`public/uploads/bulletins/bulletin-2026-11-29.pdf`
+- 相關檔案／計畫：`src/content/liveStream/2026-12-06.md`、`src/content/bulletins/2026-12-06.md`、`public/uploads/bulletins/bulletin-2026-12-06.pdf`
 - 讀取提示：只讀本卡與「下一步」，不要整檔重讀
-- 更新時間／機器：2026-12-01 08:35／LAPTOP-IISERVR8
+- 更新時間／機器：2026-12-06 23:18／AFRO
 
 ## 目前目標
 
@@ -46,6 +46,7 @@
 - 2026-11-24 清理舊直播檔殘留的 `isCurrentWeek: true`（2026-09-27、10-11、10-18、10-25 改 false）。
 - 2026-11-24 Phase 0（保留測試公告）：刪除 2505 重複 draft `2026-10-03.md`；`2026-09-12.md` 改名 `2026-09-13.md` 並加 `/media/live/2026-09-12` → `/media/live/2026-09-13/` 轉向；下架 3 支失效直播（2025-10-26 `oI5nph00Yjg` ERROR、2026-07-05 `_JRyhAcYmuM` LOGIN_REQUIRED、2026-10-11 `TchLYj4FprM` ERROR）；新增 `src/pages/404.astro`；CMS slug 改為 `{{date | date('YYYY-MM-DD')}}` 避開 UTC 前一天；新增 `scripts/preflight-check.mjs` 並接進 `publish-site.mjs`。
 - 2026-12-01 上架 2513 期週報（2026.11.29，982,369 bytes、PDF 首頁 `%PDF`）與 11-29 主日直播（`PnZ85_InFgg`，信息：在盼望中警醒等候，經文：帖撒羅尼迦前書 5:1-11）；`playableInEmbed=true`、oEmbed 200，11-22 取消 `isCurrentWeek`。`preflight` 通過、`astro build` 成功、部署成功（`200e8dc`，Actions run 46545422119），線上 PDF 200、大小一致。
+- 2026-12-06 上架 2514 期週報（2026.12.06，1,455,497 bytes、PDF 首頁 `%PDF`）與 12-06 主日直播（`psRk6yotU6A`，信息：在盼望中彼此建立，經文：帖撒羅尼迦前書 5:12-24）；11-29 取消 `isCurrentWeek`。本機缺 `node_modules`，`npm ci` 重建後 `astro build` 136 頁通過；`preflight` 通過、部署成功（`393ce67`，Actions run 47665502550），線上直播頁含影片 ID、PDF 200、大小一致。
 
 ## 進行中
 
@@ -61,7 +62,7 @@
 
 ## 風險／阻塞
 
-- 本機已有 `node_modules` 與 `dist`（2026-11-17）；換機或清掉後才需 `npm install`。`scripts/publish-site.mjs` 只需 Node 與 `gh`。
+- 本機 `node_modules` 於 2026-12-06 以 `npm ci` 重建（先前不存在，導致首次 `npm run build` 找不到 `astro`）；`dist` 可重建。換機或清掉後需再 `npm ci`。`scripts/publish-site.mjs` 只需 Node 與 `gh`。
 - `publish-site.mjs` 會自動 commit＋push＋等待 Actions；部署失敗或逾時要自行到 Actions 頁確認。
 - repo 是 GitHub Pages 使用者站（`t22319915-arch.github.io`），remote 名稱不可改。
 - 2026-10-04 主日直播連結從缺、2424 期週報缺件（沿用舊紀錄）。
@@ -72,7 +73,7 @@
 - CMS 發布的作者是 `afrokhl-alt`、本機發布是 `t22319915-arch`，`git log` 會混用兩種作者，屬正常；不要為了一致而改寫歷史。
 - 歷史資料取得只剩 Graph API 一條路（官方粉專匯出已不可用）；若 API 也不通，只能人工逐本相簿下載，約 30 本、可分次完成。
 - 若貼文是先用個人帳號發布、再分享到粉專，不會出現在粉專 API，需人工補或放棄。
-- `教會資料\`（素材收件匣）已 gitignore，**只存在目前這台 LAPTOP-IISERVR8，不會透過 Git 或 Synology 同步**；換電腦就看不到，重要素材要另外備份。
+- `教會資料\`（素材收件匣）已 gitignore，**只存在 LAPTOP-IISERVR8，不會透過 Git 或 Synology 同步**；換電腦就看不到，重要素材要另外備份。
 - 測試公告依 2026-11-24 指示保留置頂，不下架。
 - CMS slug 已改用 `{{date | date('YYYY-MM-DD')}}`，尚未從 `/admin` 實測；下次 CMS 新增直播或週報時要確認檔名等於日期。
 - `src/assets/logo-white.jpg` 未使用（4000×3938、約 1.1MB），待決定是否移除。
@@ -100,3 +101,4 @@
 - 2026-11-24：Phase 0（保留測試公告）——刪 2505 重複 draft、09-12 直播改名 09-13 並加轉向、下架 3 支失效直播、新增 404 頁、修正 CMS slug、新增 `preflight-check.mjs`（接進發布流程）。
 - 2026-11-24：收工；文件與駕駛艙更新完成，鏡像與 Synology 同步確認 `SYNCED`。
 - 2026-12-01：開工後上架 2513 期週報與 11-29 主日直播（`200e8dc`），部署成功；PROGRESS 同步更新，鏡像待收工重跑。
+- 2026-12-06：在 AFRO 上架 2514 期週報與 12-06 主日直播（`393ce67`）。Dropbox PDF 以 `dl=1` 下載、確認 `%PDF`；`npm ci` 補回 `node_modules` 後建置 136 頁通過，部署成功；線上直播頁與 PDF 均 200。

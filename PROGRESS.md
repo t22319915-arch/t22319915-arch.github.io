@@ -2,14 +2,14 @@
 
 - last_machine: LAPTOP-IISERVR8
 - last_updated: 2026-12-24T15:00:00+08:00
-- sync_state: pending
-- handoff: 2026-12-24 已上架 2516 期週報（2026.12.20，1,897,647 bytes）與 12-20 主日直播（`FNdK_L_zvic`，信息：末世的門徒：儆醒等候人子再來，路加福音 12:13-40），12-13 取消 `isCurrentWeek`；發布 `74eddef`、Actions run `51518593072` 部署成功，線上 PDF 200、首頁與直播頁顯示新影片。另已把「Church+ 主日講台→16 官網＋Telegram 先確認再上架」完整計畫存入 notes（`projects\教會網站_台中北屯貴格會\主日講台自動上架計畫-2026-12-24.md`），尚未實作；下一步在桌電 `DESKTOP-7SO6V5E` 建置。收工文件、鏡像與 Drive 同步待完成。
+- sync_state: synced
+- handoff: 2026-12-24 已上架 2516 期週報（2026.12.20，1,897,647 bytes）與 12-20 主日直播（`FNdK_L_zvic`，信息：末世的門徒：儆醒等候人子再來，路加福音 12:13-40），12-13 取消 `isCurrentWeek`；發布 `74eddef`、Actions run `51518593072` 部署成功，線上 PDF 200、首頁與直播頁顯示新影片。另已把「Church+ 主日講台→16 官網＋Telegram 先確認再上架」完整計畫存入 notes（`projects\教會網站_台中北屯貴格會\主日講台自動上架計畫-2026-12-24.md`），尚未實作；下一步在桌電 `DESKTOP-7SO6V5E` 建置。收工文件與駕駛艙已更新，鏡像完成（299 檔、82.75 MB），`check-drive` 判定 `SYNCED`。
 - MCP：notebooklm, notion
 
 ## 交接卡
 
 - 現在做到哪：12-20（2516 期）直播與週報已上架、Actions 部署成功；主日講台自動上架計畫已存 notes，尚未實作
-- 最後 commit：`74eddef`（12-20 內容發布；本次收工文件 commit 見 `git log`）
+- 最後 commit：`4fe2e56`（收工文件；同步狀態 commit 緊接其後，見 `git log`）
 - 已 push：是
 - 下一步第一個動作：在桌電 `DESKTOP-7SO6V5E` 依 notes 計畫檢查環境、建 Telegram Bot、探勘 Church+ 主日講台欄位後實作
 - 阻塞：尚未確認桌電環境；Telegram Bot 未建立；Church+ 主日講台實際欄位／週報期數來源待登入探勘；桌電目前僅 Tailscale SMB 445 可通（無 SSH／RDP／WinRM／OpenCode 遠端）

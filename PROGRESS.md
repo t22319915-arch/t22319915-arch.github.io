@@ -1,27 +1,27 @@
 # PROGRESS
 
-- last_machine: AFRO
-- last_updated: 2026-12-06T23:18:23+08:00
-- sync_state: synced
-- handoff: 2026-12-06 上架 2514 期週報（2026.12.06，1,455,497 bytes）與 12-06 主日直播（`psRk6yotU6A`，信息：在盼望中彼此建立，帖撒羅尼迦前書 5:12-24），11-29 取消 `isCurrentWeek`。本機原缺 `node_modules`，已 `npm ci` 重建；`astro build` 136 頁通過，發布 `393ce67`、Actions 部署成功，線上 PDF 與直播頁 200。收工文件與駕駛艙已更新，鏡像 293 檔、79.45 MB，`check-drive` 判定 `SYNCED`。
+- last_machine: LAPTOP-IISERVR8
+- last_updated: 2026-12-24T15:00:00+08:00
+- sync_state: pending
+- handoff: 2026-12-24 已上架 2516 期週報（2026.12.20，1,897,647 bytes）與 12-20 主日直播（`FNdK_L_zvic`，信息：末世的門徒：儆醒等候人子再來，路加福音 12:13-40），12-13 取消 `isCurrentWeek`；發布 `74eddef`、Actions run `51518593072` 部署成功，線上 PDF 200、首頁與直播頁顯示新影片。另已把「Church+ 主日講台→16 官網＋Telegram 先確認再上架」完整計畫存入 notes（`projects\教會網站_台中北屯貴格會\主日講台自動上架計畫-2026-12-24.md`），尚未實作；下一步在桌電 `DESKTOP-7SO6V5E` 建置。收工文件、鏡像與 Drive 同步待完成。
 - MCP：notebooklm, notion
 
 ## 交接卡
 
-- 現在做到哪：2514 期週報與 12-06 主日直播已上架、線上驗證 200；收工文件、駕駛艙與鏡像完成
-- 最後 commit：`a0c5fe1`（收工文件；同步狀態 commit 緊接其後，見 `git log`）
+- 現在做到哪：12-20（2516 期）直播與週報已上架、Actions 部署成功；主日講台自動上架計畫已存 notes，尚未實作
+- 最後 commit：`74eddef`（12-20 內容發布；本次收工文件 commit 見 `git log`）
 - 已 push：是
-- 下一步第一個動作：更換高解析 Hero／OG（需至少 1920 寬素材），或跑 FB 素材庫 Phase A
-- 阻塞：Hero／OG 缺高解析素材；歷史照片與兒童肖像同意原則未定
-- 相關檔案／計畫：`src/content/liveStream/2026-12-06.md`、`src/content/bulletins/2026-12-06.md`、`public/uploads/bulletins/bulletin-2026-12-06.pdf`
-- 讀取提示：只讀本卡與「下一步」，不要整檔重讀
-- 更新時間／機器：2026-12-06 23:18／AFRO
+- 下一步第一個動作：在桌電 `DESKTOP-7SO6V5E` 依 notes 計畫檢查環境、建 Telegram Bot、探勘 Church+ 主日講台欄位後實作
+- 阻塞：尚未確認桌電環境；Telegram Bot 未建立；Church+ 主日講台實際欄位／週報期數來源待登入探勘；桌電目前僅 Tailscale SMB 445 可通（無 SSH／RDP／WinRM／OpenCode 遠端）
+- 相關檔案／計畫：`<NOTES_ROOT>\projects\教會網站_台中北屯貴格會\主日講台自動上架計畫-2026-12-24.md`、`src/content/liveStream/2026-12-20.md`、`src/content/bulletins/2026-12-20.md`、`public/uploads/bulletins/bulletin-2026-12-20.pdf`
+- 讀取提示：只讀本卡與「下一步」，計畫全文看 notes 的 `主日講台自動上架計畫-2026-12-24.md`
+- 更新時間／機器：2026-12-24 15:00／LAPTOP-IISERVR8
 
 ## 目前目標
 
-1. FB 歷史素材庫 Phase A：驗證 Meta Graph API 讀得到自家粉專資料（半天，不寫程式）。
-2. 依 2026-10-27 健檢結論執行 Phase 0（下架測試公告、刪重複 draft、修正 09-12 檔名、下架 3 支失效直播、補 404 頁、修正 CMS slug；隱私頁已於 2026-11-17 完成）。
-3. 建立素材收件匣，把手上照片與文件集中，再挑選適合的內容上網站。
+1. 依 notes「主日講台自動上架計畫-2026-12-24」在桌電 `DESKTOP-7SO6V5E` 建置 Church+ 主日講台 → 16 官網自動上架（Telegram 先確認再發布，尚未實作）。
+2. FB 歷史素材庫 Phase A：驗證 Meta Graph API 讀得到自家粉專資料（半天，不寫程式）。
+3. 完成 Phase 0 收尾（高解析 Hero／OG、`logo-white.jpg` 去留）並建立素材收件匣，放入照片／文件盤點上網站。
 
 ## 已完成
 
@@ -47,18 +47,22 @@
 - 2026-11-24 Phase 0（保留測試公告）：刪除 2505 重複 draft `2026-10-03.md`；`2026-09-12.md` 改名 `2026-09-13.md` 並加 `/media/live/2026-09-12` → `/media/live/2026-09-13/` 轉向；下架 3 支失效直播（2025-10-26 `oI5nph00Yjg` ERROR、2026-07-05 `_JRyhAcYmuM` LOGIN_REQUIRED、2026-10-11 `TchLYj4FprM` ERROR）；新增 `src/pages/404.astro`；CMS slug 改為 `{{date | date('YYYY-MM-DD')}}` 避開 UTC 前一天；新增 `scripts/preflight-check.mjs` 並接進 `publish-site.mjs`。
 - 2026-12-01 上架 2513 期週報（2026.11.29，982,369 bytes、PDF 首頁 `%PDF`）與 11-29 主日直播（`PnZ85_InFgg`，信息：在盼望中警醒等候，經文：帖撒羅尼迦前書 5:1-11）；`playableInEmbed=true`、oEmbed 200，11-22 取消 `isCurrentWeek`。`preflight` 通過、`astro build` 成功、部署成功（`200e8dc`，Actions run 46545422119），線上 PDF 200、大小一致。
 - 2026-12-06 上架 2514 期週報（2026.12.06，1,455,497 bytes、PDF 首頁 `%PDF`）與 12-06 主日直播（`psRk6yotU6A`，信息：在盼望中彼此建立，經文：帖撒羅尼迦前書 5:12-24）；11-29 取消 `isCurrentWeek`。本機缺 `node_modules`，`npm ci` 重建後 `astro build` 136 頁通過；`preflight` 通過、部署成功（`393ce67`，Actions run 47665502550），線上直播頁含影片 ID、PDF 200、大小一致。
+- 2026-12-13 上架 2515 期週報（2026.12.13，1,554,834 bytes）與 12-13 主日直播（`wql5XVSx8ag`，信息：在末世時代活出真實，經文：路加福音 12:1-12）；`b7c8b5a`。
+- 2026-12-20 上架 2516 期週報（2026.12.20，1,897,647 bytes）與 12-20 主日直播（`FNdK_L_zvic`，信息：末世的門徒：儆醒等候人子再來，經文：路加福音 12:13-40）；12-13 取消 `isCurrentWeek`。發布 `74eddef`、Actions run `51518593072` 部署成功，線上 PDF 200、首頁與直播頁顯示新影片。
+- 2026-12-24 完成「Church+ 主日講台→16 官網＋Telegram 先確認再上架」計畫並存入 notes（`projects\教會網站_台中北屯貴格會\主日講台自動上架計畫-2026-12-24.md`）；尚未實作。規劃在桌電 `DESKTOP-7SO6V5E`（`D:\AI-Projects`）建置，週日 11:00 起檢查，直播＋週報 PDF 齊全才發 Telegram 確認，確認後才呼叫 `publish-site.mjs`，成功再通知。
 
 ## 進行中
 
-- 無。
+- 主日講台自動上架：計畫已定案存檔，尚未開始實作（等桌電建置）。
 
 ## 待辦
 
-1. FB 歷史素材庫 Phase A：建 Meta app、用 Graph API Explorer 打 `GET /me/accounts` 與 `GET /{page-id}/posts?limit=5`，確認自家粉專資料讀得到（約半天，不寫程式）。
-2. Phase 0 收尾：更換高解析 Hero／OG（需素材，至少 1920 寬）、決定是否移除未使用的 `src/assets/logo-white.jpg`（4000×3938、約 1.1MB）。
-3. 等使用者把照片／文件放進 `教會資料\`，盤點素材並挑選適合上網站的內容（相簿、教會簡介、場地照）。
-4. Phase 1.5：歷史週報 74 期匯入（2391–2465，2424 缺）。
-5. Phase 1：補牧師團隊、信仰宣言、教會簡介、交通資訊與 2026.04.12 相簿。
+1. 主日講台自動上架：在桌電 `DESKTOP-7SO6V5E` 依 notes 計畫先檢查環境並補裝 Node.js／Git／`gh`／Playwright，建立 `.env` 與 Telegram Bot，做 Church+ 主日講台唯讀探勘後實作；首次實際跑目標 2026-12-27（日）11:00（若如期完成）。
+2. FB 歷史素材庫 Phase A：建 Meta app、用 Graph API Explorer 打 `GET /me/accounts` 與 `GET /{page-id}/posts?limit=5`，確認自家粉專資料讀得到（約半天，不寫程式）。
+3. Phase 0 收尾：更換高解析 Hero／OG（需素材，至少 1920 寬）、決定是否移除未使用的 `src/assets/logo-white.jpg`（4000×3938、約 1.1MB）。
+4. 等使用者把照片／文件放進 `教會資料\`，盤點素材並挑選適合上網站的內容（相簿、教會簡介、場地照）。
+5. Phase 1.5：歷史週報 74 期匯入（2391–2465，2424 缺）。
+6. Phase 1：補牧師團隊、信仰宣言、教會簡介、交通資訊與 2026.04.12 相簿。
 
 ## 風險／阻塞
 
@@ -77,12 +81,17 @@
 - 測試公告依 2026-11-24 指示保留置頂，不下架。
 - CMS slug 已改用 `{{date | date('YYYY-MM-DD')}}`，尚未從 `/admin` 實測；下次 CMS 新增直播或週報時要確認檔名等於日期。
 - `src/assets/logo-white.jpg` 未使用（4000×3938、約 1.1MB），待決定是否移除。
+- 主日講台自動上架需桌電 `DESKTOP-7SO6V5E` 開機、連網、不睡眠且維持可用登入；OpenCode 不必常開，但桌電關機／斷網／睡眠就不執行。
+- 主日講台自動上架的 Telegram Bot 尚未建立；Token／Chat ID 與 Church+ 帳密只放桌電 `.env`，不進 Git；手機未按「確認上架」不會發布。
+- Church+ 主日講台實際欄位、週報 PDF 下載與期數來源尚未登入探勘；若取不到期數或 PDF，流程會停下通知，不猜測、不發布。
+- `publish-site.mjs` 的 `preflight-check.mjs` 只警告、不阻擋；自動流程需自行硬性驗證後才呼叫發布。
+- 目前從 LAPTOP 只能透過 Tailscale 看到桌電在線，僅 SMB 445 有回應，SSH／遠端桌面／WinRM／OpenCode 8080 都不通；首次建置需在桌電本機操作或由使用者開啟可遠端方式。
 
 ## 下一步
 
-1. 更換高解析 Hero／OG（需素材，至少 1920 寬），並決定是否移除未使用的 `src/assets/logo-white.jpg`。
-2. 使用者把照片／文件放進 `教會資料\`（一活動一資料夾、檔名帶日期）後盤點素材；或跑 FB 素材庫 Phase A（建 Meta app → Graph API Explorer 測 `me/accounts` 與 `/{page-id}/posts`）。
-3. 歷史週報 74 期（2391–2465，2424 缺）匯入。
+1. 主日講台自動上架：在桌電 `DESKTOP-7SO6V5E`（`D:\AI-Projects`）依 notes 計畫開始建置，先檢查環境、建立 `.env` 與 Telegram Bot，再做 Church+ 主日講台唯讀探勘與實作。
+2. 更換高解析 Hero／OG（需素材，至少 1920 寬），並決定是否移除未使用的 `src/assets/logo-white.jpg`。
+3. 使用者把照片／文件放進 `教會資料\`（一活動一資料夾、檔名帶日期）後盤點素材；或跑 FB 素材庫 Phase A（建 Meta app → Graph API Explorer 測 `me/accounts` 與 `/{page-id}/posts`）；歷史週報 74 期（2391–2465，2424 缺）匯入。
 
 ## 工作日誌
 
@@ -102,3 +111,6 @@
 - 2026-11-24：收工；文件與駕駛艙更新完成，鏡像與 Synology 同步確認 `SYNCED`。
 - 2026-12-01：開工後上架 2513 期週報與 11-29 主日直播（`200e8dc`），部署成功；PROGRESS 同步更新，鏡像待收工重跑。
 - 2026-12-06：在 AFRO 上架 2514 期週報與 12-06 主日直播（`393ce67`）。Dropbox PDF 以 `dl=1` 下載、確認 `%PDF`；`npm ci` 補回 `node_modules` 後建置 136 頁通過，部署成功；線上直播頁與 PDF 均 200。
+- 2026-12-13：上架 2515 期週報與 12-13 主日直播（`b7c8b5a`）；12-06 取消 `isCurrentWeek`。
+- 2026-12-20：上架 2516 期週報（1,897,647 bytes）與 12-20 主日直播（`FNdK_L_zvic`）；12-13 取消 `isCurrentWeek`；`74eddef`，Actions run `51518593072` 部署成功，線上 PDF 200、首頁與直播頁正常。
+- 2026-12-24：討論並定案「Church+ 主日講台 → 16 官網自動上架」計畫：排程在桌電 `DESKTOP-7SO6V5E`、週日 11:00 起檢查、直播＋週報 PDF 一次上架、Telegram 先確認再發布、成功再通知；計畫存 notes，尚未實作；收工。

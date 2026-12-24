@@ -26,6 +26,16 @@ node scripts/publish-site.mjs -m "本次更新簡短說明"
 - 不在 CMS 與本機同時修改同一個檔案；也不要直接在 GitHub 網頁改檔案，避免三方衝突。
 - 新帳號要使用 CMS 時，先由 repo admin 邀為 collaborator 並接受邀請，否則會出現 `Your GitHub user account does not have access to this repo.`
 
+## 每週主日講台／週報自動排程（Muse 雲端）
+
+- **現行主路線（2026-12-24 決議）**：Muse（毛毛）每週日下午約 15:00 雲端排程讀取 Church+「主日講台」，核對直播影片與週報 PDF 後，先在副聊天室「規劃上傳當週直播與週報」送預覽；**使用者同意後**才用教會網站 CMS 上傳直播與週報，等待部署並驗證線上結果。
+- 雲端 CMS 登入身分為 `t22319915-arch` 的 Google 帳號，與人員 CMS 帳號 `afrokhl-alt` 不同；兩者 commit 作者不同屬正常，不要改寫歷史或嘗試統一。
+- 這條路線是「先預覽、同意後發布」，與本機 `publish-site.mjs`「內容更新直接發布」不同；兩條規則各自適用，互不取代。
+- **同一週不可同時跑 Muse 排程與桌電 Telegram 自動上架**，避免重複上傳。桌電 Telegram 計畫保留為**備案、暫緩實作**（計畫在 notes：`projects\教會網站_台中北屯貴格會\主日講台自動上架計畫-2026-12-24.md`），除非使用者另行指示，不啟動。
+- 交接文件：`HANDOVER.md` 放在本機專案根目錄供 Muse／本機使用；**不進公開的網站 repo**（已用本機 `.git/info/exclude` 排除）。跨電腦同步副本放 notes 私有 repo `projects/教會網站_台中北屯貴格會/HANDOVER.md`，由 OpenCode 收工時複製更新。
+- Muse 每週更新 `HANDOVER.md` 後，OpenCode 收工時同步 notes 副本；若 Muse 因登入失效、資料缺漏或驗證失敗停下，不改用猜測內容、不 force push、不改寫歷史。
+- 已知資料落差（預覽時由使用者確認）：2026-12-20 Church+ 影片連結為 `lVhY0mU9J6c`、網站現有為 `FNdK_L_zvic`；Church+ 的 12-20／12-13 聖經章節欄空白。自動排程不得自行替換連結或編造經文。
+
 ## 素材與資料夾約定
 
 - `教會資料\`：原始素材收件匣（粉專匯出、照片、文件），已列入 `.gitignore`，不進 Git、不發布。

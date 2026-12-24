@@ -1,27 +1,27 @@
 # PROGRESS
 
 - last_machine: LAPTOP-IISERVR8
-- last_updated: 2026-12-24T15:00:00+08:00
-- sync_state: synced
-- handoff: 2026-12-24 已上架 2516 期週報（2026.12.20，1,897,647 bytes）與 12-20 主日直播（`FNdK_L_zvic`，信息：末世的門徒：儆醒等候人子再來，路加福音 12:13-40），12-13 取消 `isCurrentWeek`；發布 `74eddef`、Actions run `51518593072` 部署成功，線上 PDF 200、首頁與直播頁顯示新影片。另已把「Church+ 主日講台→16 官網＋Telegram 先確認再上架」完整計畫存入 notes（`projects\教會網站_台中北屯貴格會\主日講台自動上架計畫-2026-12-24.md`），尚未實作；下一步在桌電 `DESKTOP-7SO6V5E` 建置。收工文件與駕駛艙已更新，鏡像完成（299 檔、82.75 MB），`check-drive` 判定 `SYNCED`。
+- last_updated: 2026-12-24T15:18:49+08:00
+- sync_state: pending
+- handoff: 2026-12-24 更新決議：每週主日直播／週報先採用 Muse（毛毛）雲端排程（週日約 15:00 讀 Church+ → 副聊天室預覽 → 使用者同意 → CMS 上傳 → 部署驗證；首次試跑 2026-12-27）；桌電 Telegram 自動上架計畫保留為備案、暫緩實作，兩條路線不可同時執行。`HANDOVER.md` 留在專案根目錄供 Muse 更新（不進公開 repo），同步副本存入 notes。`AGENTS.md`／`PROGRESS.md`／notes 已更新；收工鏡像與 Drive 同步待完成。
 - MCP：notebooklm, notion
 
 ## 交接卡
 
-- 現在做到哪：12-20（2516 期）直播與週報已上架、Actions 部署成功；主日講台自動上架計畫已存 notes，尚未實作
-- 最後 commit：`4fe2e56`（收工文件；同步狀態 commit 緊接其後，見 `git log`）
+- 現在做到哪：2026-12-20（2516 期）直播與週報已上架；2026-12-24 決議先試 Muse 雲端排程、桌電 Telegram 計畫保留備案，相關文件已更新
+- 最後 commit：`74eddef`（12-20 內容發布；本次收工文件 commit 見 `git log`）
 - 已 push：是
-- 下一步第一個動作：在桌電 `DESKTOP-7SO6V5E` 依 notes 計畫檢查環境、建 Telegram Bot、探勘 Church+ 主日講台欄位後實作
-- 阻塞：尚未確認桌電環境；Telegram Bot 未建立；Church+ 主日講台實際欄位／週報期數來源待登入探勘；桌電目前僅 Tailscale SMB 445 可通（無 SSH／RDP／WinRM／OpenCode 遠端）
-- 相關檔案／計畫：`<NOTES_ROOT>\projects\教會網站_台中北屯貴格會\主日講台自動上架計畫-2026-12-24.md`、`src/content/liveStream/2026-12-20.md`、`src/content/bulletins/2026-12-20.md`、`public/uploads/bulletins/bulletin-2026-12-20.pdf`
-- 讀取提示：只讀本卡與「下一步」，計畫全文看 notes 的 `主日講台自動上架計畫-2026-12-24.md`
-- 更新時間／機器：2026-12-24 15:00／LAPTOP-IISERVR8
+- 下一步第一個動作：等 2026-12-27（日）約 15:00 Muse 首次試跑；收到副聊天室預覽後確認影片、期數、經文與 PDF，同意才上傳；成功後把結果回寫 `HANDOVER.md` 並同步 notes
+- 阻塞：Muse 排程在雲端，無法從本機直接驗證；Church+ 登入 session 長度未確認；12-20 Church+ 影片連結（`lVhY0mU9J6c`）與網站（`FNdK_L_zvic`）不同、12-20／12-13 聖經章節欄空白，預覽時需確認
+- 相關檔案／計畫：`HANDOVER.md`（本機根目錄；同步副本 `<NOTES_ROOT>\projects\教會網站_台中北屯貴格會\HANDOVER.md`）、`<NOTES_ROOT>\projects\教會網站_台中北屯貴格會\主日講台自動上架計畫-2026-12-24.md`（備案）
+- 讀取提示：只讀本卡與「下一步」，Muse 排程細節看 notes 的 `HANDOVER.md`
+- 更新時間／機器：2026-12-24 15:18／LAPTOP-IISERVR8
 
 ## 目前目標
 
-1. 依 notes「主日講台自動上架計畫-2026-12-24」在桌電 `DESKTOP-7SO6V5E` 建置 Church+ 主日講台 → 16 官網自動上架（Telegram 先確認再發布，尚未實作）。
-2. FB 歷史素材庫 Phase A：驗證 Meta Graph API 讀得到自家粉專資料（半天，不寫程式）。
-3. 完成 Phase 0 收尾（高解析 Hero／OG、`logo-white.jpg` 去留）並建立素材收件匣，放入照片／文件盤點上網站。
+1. 先試 Muse 雲端排程（每週日約 15:00）：2026-12-27 首次試跑，依 `HANDOVER.md` 流程預覽、同意後 CMS 上傳並驗證線上結果。
+2. 桌電 `DESKTOP-7SO6V5E` 的 Telegram 自動上架計畫保留備案、暫緩實作；除非 Muse 路線停用並經使用者指示，不啟動、不與 Muse 同時執行。
+3. FB 歷史素材庫 Phase A／Phase 0 收尾（高解析 Hero／OG、`logo-white.jpg` 去留、素材收件匣）與歷史週報匯入。
 
 ## 已完成
 
@@ -50,19 +50,22 @@
 - 2026-12-13 上架 2515 期週報（2026.12.13，1,554,834 bytes）與 12-13 主日直播（`wql5XVSx8ag`，信息：在末世時代活出真實，經文：路加福音 12:1-12）；`b7c8b5a`。
 - 2026-12-20 上架 2516 期週報（2026.12.20，1,897,647 bytes）與 12-20 主日直播（`FNdK_L_zvic`，信息：末世的門徒：儆醒等候人子再來，經文：路加福音 12:13-40）；12-13 取消 `isCurrentWeek`。發布 `74eddef`、Actions run `51518593072` 部署成功，線上 PDF 200、首頁與直播頁顯示新影片。
 - 2026-12-24 完成「Church+ 主日講台→16 官網＋Telegram 先確認再上架」計畫並存入 notes（`projects\教會網站_台中北屯貴格會\主日講台自動上架計畫-2026-12-24.md`）；尚未實作。規劃在桌電 `DESKTOP-7SO6V5E`（`D:\AI-Projects`）建置，週日 11:00 起檢查，直播＋週報 PDF 齊全才發 Telegram 確認，確認後才呼叫 `publish-site.mjs`，成功再通知。
+- 2026-12-24 檢查 Muse（毛毛）交接文件 `HANDOVER.md`（20261224-1508-毛毛-01）：Church+ 與 CMS 雲端登入唯讀測試通過、每週日約 15:00 排程已建立、首次試跑 2026-12-27；使用者裁示 **先試 Muse 雲端排程（現行主路線）**，桌電 Telegram 計畫保留備案、暫緩實作，兩條路線不可同時執行；`AGENTS.md`、`PROGRESS.md`、`HANDOVER.md` 與 notes 已更新，`HANDOVER.md` 不進公開 repo、同步副本存 notes。
 
 ## 進行中
 
-- 主日講台自動上架：計畫已定案存檔，尚未開始實作（等桌電建置）。
+- 等 Muse 雲端排程 2026-12-27（日）約 15:00 首次試跑：副聊天室送預覽 → 使用者同意 → CMS 上傳直播＋週報 → 部署驗證；結果回寫 `HANDOVER.md`。
+- 桌電 `DESKTOP-7SO6V5E` Telegram 自動上架計畫：**備案、暫緩實作**，不啟動。
 
 ## 待辦
 
-1. 主日講台自動上架：在桌電 `DESKTOP-7SO6V5E` 依 notes 計畫先檢查環境並補裝 Node.js／Git／`gh`／Playwright，建立 `.env` 與 Telegram Bot，做 Church+ 主日講台唯讀探勘後實作；首次實際跑目標 2026-12-27（日）11:00（若如期完成）。
-2. FB 歷史素材庫 Phase A：建 Meta app、用 Graph API Explorer 打 `GET /me/accounts` 與 `GET /{page-id}/posts?limit=5`，確認自家粉專資料讀得到（約半天，不寫程式）。
-3. Phase 0 收尾：更換高解析 Hero／OG（需素材，至少 1920 寬）、決定是否移除未使用的 `src/assets/logo-white.jpg`（4000×3938、約 1.1MB）。
-4. 等使用者把照片／文件放進 `教會資料\`，盤點素材並挑選適合上網站的內容（相簿、教會簡介、場地照）。
-5. Phase 1.5：歷史週報 74 期匯入（2391–2465，2424 缺）。
-6. Phase 1：補牧師團隊、信仰宣言、教會簡介、交通資訊與 2026.04.12 相簿。
+1. 每週主日講台／週報（現行主路線）：等 2026-12-27（日）約 15:00 Muse 排程送預覽；確認 Church+ 影片連結（12-20 落差 `lVhY0mU9J6c`／`FNdK_L_zvic`）、期數、經文（Church+ 12-20／12-13 聖經章節欄空白）與 PDF 後才同意上傳；成功後把結果回寫 `HANDOVER.md` 並同步 notes。
+2. 桌電 Telegram 自動上架計畫：保留備案、暫緩實作；除非 Muse 路線停用並經使用者指示，不建置、不與 Muse 同時執行。
+3. FB 歷史素材庫 Phase A：建 Meta app、用 Graph API Explorer 打 `GET /me/accounts` 與 `GET /{page-id}/posts?limit=5`，確認自家粉專資料讀得到（約半天，不寫程式）。
+4. Phase 0 收尾：更換高解析 Hero／OG（需素材，至少 1920 寬）、決定是否移除未使用的 `src/assets/logo-white.jpg`（4000×3938、約 1.1MB）。
+5. 等使用者把照片／文件放進 `教會資料\`，盤點素材並挑選適合上網站的內容（相簿、教會簡介、場地照）。
+6. Phase 1.5：歷史週報 74 期匯入（2391–2465，2424 缺）。
+7. Phase 1：補牧師團隊、信仰宣言、教會簡介、交通資訊與 2026.04.12 相簿。
 
 ## 風險／阻塞
 
@@ -81,15 +84,17 @@
 - 測試公告依 2026-11-24 指示保留置頂，不下架。
 - CMS slug 已改用 `{{date | date('YYYY-MM-DD')}}`，尚未從 `/admin` 實測；下次 CMS 新增直播或週報時要確認檔名等於日期。
 - `src/assets/logo-white.jpg` 未使用（4000×3938、約 1.1MB），待決定是否移除。
-- 主日講台自動上架需桌電 `DESKTOP-7SO6V5E` 開機、連網、不睡眠且維持可用登入；OpenCode 不必常開，但桌電關機／斷網／睡眠就不執行。
-- 主日講台自動上架的 Telegram Bot 尚未建立；Token／Chat ID 與 Church+ 帳密只放桌電 `.env`，不進 Git；手機未按「確認上架」不會發布。
-- Church+ 主日講台實際欄位、週報 PDF 下載與期數來源尚未登入探勘；若取不到期數或 PDF，流程會停下通知，不猜測、不發布。
-- `publish-site.mjs` 的 `preflight-check.mjs` 只警告、不阻擋；自動流程需自行硬性驗證後才呼叫發布。
-- 目前從 LAPTOP 只能透過 Tailscale 看到桌電在線，僅 SMB 445 有回應，SSH／遠端桌面／WinRM／OpenCode 8080 都不通；首次建置需在桌電本機操作或由使用者開啟可遠端方式。
+- 每週上傳現行主路線為 Muse 雲端排程（Muse 登入身分 `t22319915-arch` 的 Google 帳號；人員 CMS `afrokhl-alt` 是另一條人工登入路線）；排程在雲端，無法從本機直接驗證是否觸發，首次試跑 2026-12-27 才實測。
+- Muse 尚未實際用 CMS 完成一次完整上傳；Church+／CMS 登入 session 能維持多久、是否會要求重新驗證未確認，過期時需使用者協助重新登入。
+- 已知資料落差（預覽時確認，不自行替換連結或編造經文）：2026-12-20 Church+ 影片連結為 `lVhY0mU9J6c`、網站現有為 `FNdK_L_zvic`；Church+ 12-20／12-13 聖經章節欄空白。
+- Muse 雲端 CMS 發布後，本機專案會暫時落後線上版本；下次開工先 `git fetch` 對齊，不在 CMS 與本機同時修改同一週檔案。
+- `HANDOVER.md` 留在本機專案根目錄供 Muse 更新，已用 `.git/info/exclude` 排除，**不進公開 repo**；跨電腦同步副本在 notes 私有 repo `projects\教會網站_台中北屯貴格會\HANDOVER.md`，收工時複製更新。
+- 桌電 `DESKTOP-7SO6V5E` Telegram 自動上架計畫保留備案、暫緩實作，不得與 Muse 排程同時執行，避免重複上傳。
+- 若未來重啟桌電備案：需桌電開機、連網、不睡眠且維持可用登入，Telegram Bot 尚未建立，Church+ 主日講台欄位／期數來源需登入探勘；桌電目前僅 Tailscale SMB 445 可通（無 SSH／RDP／WinRM／OpenCode 遠端）；`publish-site.mjs` 的 `preflight-check.mjs` 只警告，需自行硬性驗證。
 
 ## 下一步
 
-1. 主日講台自動上架：在桌電 `DESKTOP-7SO6V5E`（`D:\AI-Projects`）依 notes 計畫開始建置，先檢查環境、建立 `.env` 與 Telegram Bot，再做 Church+ 主日講台唯讀探勘與實作。
+1. 2026-12-27（日）約 15:00 等 Muse 副聊天室預覽，確認影片、期數、經文與 PDF 後決定是否同意上傳；部署後驗證線上結果，把試跑結果回寫 `HANDOVER.md` 並同步 notes 副本。
 2. 更換高解析 Hero／OG（需素材，至少 1920 寬），並決定是否移除未使用的 `src/assets/logo-white.jpg`。
 3. 使用者把照片／文件放進 `教會資料\`（一活動一資料夾、檔名帶日期）後盤點素材；或跑 FB 素材庫 Phase A（建 Meta app → Graph API Explorer 測 `me/accounts` 與 `/{page-id}/posts`）；歷史週報 74 期（2391–2465，2424 缺）匯入。
 
@@ -114,3 +119,4 @@
 - 2026-12-13：上架 2515 期週報與 12-13 主日直播（`b7c8b5a`）；12-06 取消 `isCurrentWeek`。
 - 2026-12-20：上架 2516 期週報（1,897,647 bytes）與 12-20 主日直播（`FNdK_L_zvic`）；12-13 取消 `isCurrentWeek`；`74eddef`，Actions run `51518593072` 部署成功，線上 PDF 200、首頁與直播頁正常。
 - 2026-12-24：討論並定案「Church+ 主日講台 → 16 官網自動上架」計畫：排程在桌電 `DESKTOP-7SO6V5E`、週日 11:00 起檢查、直播＋週報 PDF 一次上架、Telegram 先確認再發布、成功再通知；計畫存 notes，尚未實作；收工。
+- 2026-12-24：檢查 Muse（毛毛）交接文件 `HANDOVER.md`（雲端登入唯讀測試通過、每週日約 15:00 排程已建立、首次試跑 2026-12-27）；使用者裁示先試 Muse（現行主路線），桌電 Telegram 計畫保留備案、暫緩實作，兩條路線不可同時執行。`AGENTS.md` 補 Muse 發布規則與分工，`HANDOVER.md` 不進公開 repo、同步副本存 notes，`PROGRESS.md` 與駕駛艙更新；收工。

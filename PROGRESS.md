@@ -1,15 +1,15 @@
 # PROGRESS
 
 - last_machine: LAPTOP-IISERVR8
-- last_updated: 2026-12-24T15:18:49+08:00
-- sync_state: pending
-- handoff: 2026-12-24 更新決議：每週主日直播／週報先採用 Muse（毛毛）雲端排程（週日約 15:00 讀 Church+ → 副聊天室預覽 → 使用者同意 → CMS 上傳 → 部署驗證；首次試跑 2026-12-27）；桌電 Telegram 自動上架計畫保留為備案、暫緩實作，兩條路線不可同時執行。`HANDOVER.md` 留在專案根目錄供 Muse 更新（不進公開 repo），同步副本存入 notes。`AGENTS.md`／`PROGRESS.md`／notes 已更新；收工鏡像與 Drive 同步待完成。
+- last_updated: 2026-12-24T15:32:00+08:00
+- sync_state: synced
+- handoff: 2026-12-24 更新決議：每週主日直播／週報先採用 Muse（毛毛）雲端排程（週日約 15:00 讀 Church+ → 副聊天室預覽 → 使用者同意 → CMS 上傳 → 部署驗證；首次試跑 2026-12-27）；桌電 Telegram 自動上架計畫保留為備案、暫緩實作，兩條路線不可同時執行。`HANDOVER.md` 留在專案根目錄供 Muse 更新（不進公開 repo，已用 `.git/info/exclude` 排除），同步副本存入 notes；`AGENTS.md`／`PROGRESS.md`／notes 與駕駛艙已更新，收工 commit `e58a210` 已 push，鏡像完成（299 檔、82.75 MB），`check-drive` 判定 `SYNCED`。
 - MCP：notebooklm, notion
 
 ## 交接卡
 
 - 現在做到哪：2026-12-20（2516 期）直播與週報已上架；2026-12-24 決議先試 Muse 雲端排程、桌電 Telegram 計畫保留備案，相關文件已更新
-- 最後 commit：`74eddef`（12-20 內容發布；本次收工文件 commit 見 `git log`）
+- 最後 commit：`e58a210`（收工文件；同步狀態 commit 緊接其後，見 `git log`）
 - 已 push：是
 - 下一步第一個動作：等 2026-12-27（日）約 15:00 Muse 首次試跑；收到副聊天室預覽後確認影片、期數、經文與 PDF，同意才上傳；成功後把結果回寫 `HANDOVER.md` 並同步 notes
 - 阻塞：Muse 排程在雲端，無法從本機直接驗證；Church+ 登入 session 長度未確認；12-20 Church+ 影片連結（`lVhY0mU9J6c`）與網站（`FNdK_L_zvic`）不同、12-20／12-13 聖經章節欄空白，預覽時需確認
